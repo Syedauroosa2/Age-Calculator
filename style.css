@@ -1,0 +1,76 @@
+body{
+    background-image: url(./I\ guess\ ur\ age.jpg);
+    background-size: 1500px;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    background-position: center;
+   
+    
+    
+}
+
+h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+
+.container{
+    background-color:transparent;
+    padding: 50px;
+    border-radius: 27px;
+    width: 500px;
+     box-shadow: 8px 8px 15px grey;
+     text-align: center;
+     position: relative;
+     top: 240px;
+     
+    
+}
+
+button{
+   padding: 6px ;
+  border-radius: 10px;
+    border: 1px solid rgb(223, 80, 180);
+    cursor: pointer;
+    font-size: 16px;
+   background-color: white;
+   color: grey;
+   box-shadow: 5px 4px 12px gray;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+button:hover{
+    background-color: rgb(223, 80, 180);
+    color: white;
+    border: 1px solid gray;
+}
+
+
+
+
+label {
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: white;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+input {
+  padding: 7px;
+  border: 1px solid bisque;
+  border-radius: 5px;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 5px 4px 12px gray;
+}
+
+p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 18px;
+    text-shadow: 5px 5px 12px gray;
+}
